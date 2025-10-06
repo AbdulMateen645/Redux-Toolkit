@@ -34,7 +34,7 @@ Practical usage of `useDispatch` and `useSelector` hooks for accessing and modif
 API Integration
 Handling asynchronous API calls using `createAsyncThunk` and middleware.
 
-Local Storage Integration**
+Local Storage Integration
 Implementing local storage to persist Redux state between page reloads.
 
 ## Technologies Used
