@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js + Redux Toolkit Practice Project
 
-## Getting Started
+This project demonstrates the integration of **Redux Toolkit** with **Next.js** for efficient state management, API handling, and data persistence. It covers the complete workflow from creating slices to managing global state and interacting with UI components.
 
-First, run the development server:
+---
+
+Key Features
+
+File and Folder Structure
+Organized setup using separate `store` and `provider` directories for better scalability.
+
+Sending and displaying data through UI components using Redux state.
+
+Redux Slices
+Creating and managing multiple slices for modular state control.
+
+Data Storage
+Implementing data storage and updates in Redux Toolkit.
+Fetching Data
+Retrieving and rendering data from the Redux store in the Next.js interface.
+
+Deleting Data
+Removing data from the Redux store with immediate UI updates.
+
+Data Sharing Between Pages
+Passing and managing data across multiple Next.js pages using the Redux global store.
+
+Multiple Slice Management
+Setting up and maintaining multiple slices under one Redux store.
+
+Redux Hooks
+Practical usage of `useDispatch` and `useSelector` hooks for accessing and modifying the Redux store.
+
+API Integration
+Handling asynchronous API calls using `createAsyncThunk` and middleware.
+
+Local Storage Integration**
+Implementing local storage to persist Redux state between page reloads.
+
+## Technologies Used
+
+- Next.js 13+
+- React 18
+- Redux Toolkit
+- Redux DevTools
+- Axios (for API requests)
+- Local Storage API
+
+---
+
+## Setup Instructions
 
 ```bash
+# Clone this repository
+git clone https://github.com/AbdulMateen645/Redux-Toolkit.git
+
+# Navigate into the project directory
+cd <your-repo>
+
+# Install dependencies
+npm install
+
+# Start the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Open http://localhost:3000 in your browser
